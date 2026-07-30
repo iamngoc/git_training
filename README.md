@@ -1,1 +1,4 @@
-# git_training
+# Mein Git Projekt
+
+Ich lerne Git.
+test
